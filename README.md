@@ -2,6 +2,10 @@
 
 SALO is a modern web application that helps users find and access exclusive discounts across Pakistan. Browse deals from clothing brands, restaurants, pharmacies, and supermarkets all in one place.
 
+### 🌐 Live Overview
+
+[![View Live](https://img.shields.io/badge/View%20Live-%231DA1F2?style=for-the-badge&logo=github&logoColor=white)](https://saadmdev.github.io/Salo/#/)
+
 ## Features
 
 - 🏷️ **Exclusive Discounts** - Access special offers from trusted brands
